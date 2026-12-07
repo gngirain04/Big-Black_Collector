@@ -1,6 +1,6 @@
 # Big Black Collector
 
-Autonomous recycling rover for ECE 3331 (Project Lab I) at Texas Tech, team **Project Vibes**.
+Autonomous recycling rover for ECE 3331 (Project Lab I) at Texas Tech, team **Project Vibez**.
 
 The rover sweeps an arena collecting washers, sorts them by color on board, keeps the ones
 that match its team color, then finds its team's IR beacon and deposits them in the bucket.
